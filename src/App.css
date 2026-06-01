@@ -1,0 +1,144 @@
+:root {
+  --color-crema: #F3F0E2;        /* Fondo general */
+  --color-verde-oscuro: #4E6E58; /* Encabezados y acentos fuertes */
+  --color-verde-claro: #C5D97E;  /* Progreso e impacto */
+  --color-azul-claro: #A5D8F3;   /* Fondos secundarios/tarjetas */
+  --color-azul-medio: #3B73B9;   /* Botones y navegación activa */
+  --color-blanco: #FFFFFF;
+}
+
+body {
+  background-color: var(--color-crema);
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+.App {
+  background-color: var(--color-crema);
+  min-height: 100vh;
+}
+
+.home-container {
+  padding: 20px;
+  max-width: 450px;
+  margin: 0 auto;
+  padding-bottom: 100px;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.logo {
+  color: var(--color-verde-oscuro);
+  font-size: 24px;
+  font-weight: bold;
+  margin: 0;
+}
+.logo span { color: var(--color-azul-medio); }
+
+.token-badge {
+  background-color: var(--color-verde-oscuro);
+  color: var(--color-blanco);
+  padding: 8px 16px;
+  border-radius: 20px;
+  font-weight: bold;
+}
+
+/* Tarjeta Principal Estilo Premium */
+.main-card {
+  background: linear-gradient(135deg, var(--color-verde-oscuro), #385341);
+  color: white;
+  padding: 25px;
+  border-radius: 24px;
+  margin-bottom: 20px;
+  box-shadow: 0 8px 16px rgba(0,0,0,0.06);
+}
+
+.welcome-text { margin: 0; font-size: 14px; opacity: 0.8; }
+.user-name { margin: 5px 0 20px 0; font-size: 24px; }
+.label { font-size: 12px; letter-spacing: 1px; opacity: 0.7; margin: 0; }
+
+.big-number {
+  font-size: 64px;
+  font-weight: bold;
+  color: var(--color-verde-claro);
+  line-height: 1;
+  margin: 10px 0;
+}
+
+.sub-label { margin: 0; font-size: 14px; }
+
+/* Grid de Indicadores */
+.stats-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 15px;
+  margin-bottom: 20px;
+}
+
+.stat-item {
+  background-color: var(--color-blanco);
+  padding: 20px;
+  border-radius: 18px;
+  text-align: center;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.02);
+  color: var(--color-verde-oscuro);
+}
+.stat-item h3 { margin: 10px 0 5px 0; font-size: 20px; }
+.stat-item p { margin: 0; font-size: 12px; opacity: 0.7; }
+
+/* Tarjeta Comunitaria */
+.community-card {
+  background-color: var(--color-azul-claro);
+  padding: 20px;
+  border-radius: 24px;
+  color: #1a365d;
+}
+.community-card h3 { margin: 0; }
+
+.progress-container {
+  background: rgba(255, 255, 255, 0.4);
+  height: 10px;
+  border-radius: 5px;
+  margin: 15px 0;
+  overflow: hidden;
+}
+
+.progress-bar {
+  background-color: var(--color-azul-medio);
+  height: 100%;
+}
+
+/* Navegación Inferior Fija */
+.bottom-nav {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  background: var(--color-blanco);
+  display: flex;
+  justify-content: space-around;
+  padding: 12px;
+  box-shadow: 0 -4px 10px rgba(0,0,0,0.03);
+}
+
+.nav-item {
+  background: none;
+  border: none;
+  color: #888;
+  font-size: 11px;
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+}
+
+.nav-item.active {
+  color: var(--color-verde-oscuro);
+  font-weight: bold;
+}
